@@ -49,7 +49,7 @@ The repository includes source code, infrastructure templates, technical documen
 - Cloud Operations
 
 My goal is to continue developing practical cloud engineering expertise and progress toward becoming a Cloud Architect.
-## Hi there 👋
+
 
 <!--
 **Michael-lab-cloud/Michael-lab-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
